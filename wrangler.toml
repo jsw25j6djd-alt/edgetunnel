@@ -8,4 +8,5 @@ binding = "KV"
 id = "364a7b3f2e5c46f597a8763e2c5d043d"
 
 [vars]
-ADMIN = "123456789"
+ADMIN = "88888888"
+UUID = "b326d7e4-6c84-449e-809b-c25ef8adebd8"
